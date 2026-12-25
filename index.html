@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QG。ONE 固件更新中心</title>
+  <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+  <style>
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f172a; color: #f8fafc; display: flex; justify-content: center;
+      align-items: center; min-height: 100vh; text-align: center; padding: 20px;
+    }
+    .card {
+      background: #1e293b; border: 1px solid #334155; border-radius: 16px;
+      padding: 36px 28px; max-width: 420px; width: 100%; box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: 1px; }
+    .cyan { color: #38bdf8; }
+    p { color: #94a3b8; font-size: 15px; line-height: 1.6; margin: 12px 0 24px; }
+    .note { font-size: 13px; color: #64748b; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>QG<span class="cyan">。ONE</span></h1>
+    <p>香港實時交通到站顯示器 · 官方固件更新<br>請以 USB 線連接電腦，並使用 Chrome / Edge 開啟</p>
+    <esp-web-install-button manifest="./manifest.json"></esp-web-install-button>
+    <div class="note">提示：升級時請勿勾選「Erase device」，即可保留原有 Wi-Fi 及路線設定。</div>
+  </div>
+</body>
+</html>
